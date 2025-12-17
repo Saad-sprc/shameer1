@@ -1,0 +1,56 @@
+<! DOCTYPE html>
+<html>
+   <head>
+      <title> Html Forms </title> 
+   </head>
+    <body>  
+<form>  
+<h1> 
+    My First Form     
+</h1>
+<fieldset> <! -- to show box around related elements -- >
+    <legend> Personal Information </legend> 
+    <label> First Name </label>
+    <input type="text"> <br> <br>
+    <label> Last Name </label>
+    <input type="text"> <br> <br>
+    <label> Age </label>
+    <input min="1" max="35" type="number"> <br> <br>
+    <label> Date of Birth </label>
+    <input type="date"> <br> <br>
+    <label> City  </label>
+    <select id="city" name="city" size="3">
+        <option value="Faisalabad" selected>Faisalabad</option>
+        <option value="Lahore">Lahore</option>
+        <option value="Islamabad">Islamabad</option>
+        <option value="Quetta">Quetta</option>
+        <option value="Peshawar">Peshawar</option>
+    </select> <br> <br>
+    <label> Gender  </label> <! -- drop down -- >
+    <select>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select> <br> <br>
+    <label> Gender</label> <! -- radio button -- >
+    <input type="radio" id="male" name="gender" value="male"> Male
+    <input type="radio" id="female" name="gender" value="female"> Female
+    <input type="radio" id="other" name="gender" value="other"> Other <br> <br>
+    <label> Phone Number </label>
+    <input type="number" placeholder="+9212345678910"> <br> <br>
+    <label> Email </label>
+    <input type="email" placeholder="aaaa@gmail.com"> <br> <br>
+    <label> Password </label>
+    <input type="password"> <br> <br>
+    <label>Enter your introduction of 1-2 lines</label>
+    <textarea rows="4" cols="30" placeholder="Write something about yourself"></textarea> <br> <br>
+    <! another way to write textarea -- >
+    <textarea type="message" rows="4" cols="30"> Write something about yourself </textarea> <br> <br>
+    <input type="checkbox"> I agree to the terms and conditions <br> <br>  
+    <button type="button" onclick="alert('Hello I am here to help you contact me.')">Help</button>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</fieldset>
+</form>
+</body>   
+</html>
